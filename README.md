@@ -1,5 +1,5 @@
 <h2 align="center">Here for Gossips??</h2>
-<h2 align="center">👋 Web Developer / DSA + System Design / QA Testing / IT Support</h2>
+<h2 align="center">Web Developer / DSA + System Design / QA Testing / IT Support</h2>
 <p align="center">
   Check out my website for more info 👇<br><br>
   <a href="https://profile-five-lyart.vercel.app" target="_blank">
@@ -7,5 +7,5 @@
   </a>
 </p>
 
-<p align="center"> I like exploring things- Electronics are my things
+<p align="center"> I like exploring things- Machines are my things
 </p>
