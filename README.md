@@ -1,4 +1,4 @@
-<h2 align="center">👋 Hi there!</h2>
+<h2 align="center">Here for Gossips??</h2>
 <h2 align="center">👋 Web Developer / DSA + System Design / QA Testing / IT Support</h2>
 <p align="center">
   Check out my website for more info 👇<br><br>
@@ -7,5 +7,5 @@
   </a>
 </p>
 
-<p align="center"> Do check my RESUME
+<p align="center"> I like exploring things- Electronics are my things
 </p>
